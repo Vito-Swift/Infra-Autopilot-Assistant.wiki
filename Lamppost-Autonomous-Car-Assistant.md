@@ -1,5 +1,3 @@
-# Lamppost Autonomous Car Assistant
-
 ## Description
 
 This project is a demo system using BATS Transmission Protocol (BTP) to provide fast data transmission in an edge-autocar system. 
